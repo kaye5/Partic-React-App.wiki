@@ -1,1 +1,2 @@
-* Setting up react
+* [Home](https://github.com/kaye5/partic-tugas-akhir-web1/wiki)
+* [Setting up react](https://github.com/kaye5/partic-tugas-akhir-web1/wiki/Setup)
